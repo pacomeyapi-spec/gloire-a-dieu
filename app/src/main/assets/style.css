@@ -47,3 +47,6 @@ input[type=search]::-webkit-search-cancel-button,input[type=search]::-webkit-sea
 mark{background:rgba(184,150,62,.33);color:inherit;padding:0 .08em;border-radius:2px}
 .nojs{padding:1.4em 1.2em;font-size:.88em;line-height:1.6;color:var(--muted)}
 .note{padding:1em 1.1em;font-size:.8em;color:var(--muted);text-align:center;line-height:1.6}
+
+@supports (padding: env(safe-area-inset-top)){@media (display-mode:standalone){.bar{padding-top:calc(.6em + env(safe-area-inset-top))}.tabs{top:0}body{padding-bottom:env(safe-area-inset-bottom)}}}
+@media (min-width:700px){.wrap,.page,.content-page{max-width:720px;margin:0 auto}.grid{grid-template-columns:repeat(8,1fr)}}
