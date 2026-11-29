@@ -23,6 +23,8 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - name: Prepare site
         run: |
           cp -r app/src/main/assets _site
