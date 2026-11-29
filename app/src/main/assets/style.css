@@ -49,4 +49,4 @@ mark{background:rgba(184,150,62,.33);color:inherit;padding:0 .08em;border-radius
 .note{padding:1em 1.1em;font-size:.8em;color:var(--muted);text-align:center;line-height:1.6}
 
 @supports (padding: env(safe-area-inset-top)){@media (display-mode:standalone){.bar{padding-top:calc(.6em + env(safe-area-inset-top))}.tabs{top:0}body{padding-bottom:env(safe-area-inset-bottom)}}}
-@media (min-width:700px){.wrap,.page,.content-page{max-width:720px;margin:0 auto}.grid{grid-template-columns:repeat(8,1fr)}}
+@media (min-width:760px){body{max-width:880px;margin:0 auto;background:var(--cream);box-shadow:0 0 28px rgba(15,37,71,.09)}.grid{grid-template-columns:repeat(8,1fr)}.hero{padding:2.4em 1.2em 2em}.hero h1{font-size:1.9em}}
